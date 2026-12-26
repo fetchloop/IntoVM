@@ -5,7 +5,7 @@
 ## 🎯 What is IntoVM?
 
 Modern malware is designed to detect when it's being analyzed in virtual machines or sandboxes, and when it detects these environments, it refuses to run. IntoVM flips this defensive behavior into a protection mechanism by making your system look like a VM or sandbox to malware.
-Think of it like placing a scarecrow in a field. The birds don't fly away because someone is actively trying to harm them, simply due to the insinuation that something looks like it might. Similarly, IntoVM adds indicators that malware looks for, causing it to terminate before it can cause harm.
+Think of it like placing a scarecrow in a field. The birds don't fly away because someone is actively trying to harm them, simply due to the insinuation that something looks like it might. Similarly, IntoVM adds indicators that VM-aware malware looks for, causing it to terminate before it can cause harm.
 
 ## 🛡️ How It Works
 
